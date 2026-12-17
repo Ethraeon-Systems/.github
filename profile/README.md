@@ -13,6 +13,8 @@ Cross-sector and cross-border multi-agent applications, specialized cloud engine
 
 Browse. Explore. Engage.
 
+Edition ETH_10, updated 2026-12-17. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-17.
+
 ## Category-leading enterprise built for AGI and ASI class and post-quantum solutions
 
 Sovereign Recursive Intelligence (SRI) is a human-anchored continuity architecture. It preserves intent, constraints, evidence, authorship, governance and accountability across distributed machine systems, with every decision and every authority kept with people.
