@@ -13,7 +13,14 @@ Cross-sector and cross-border multi-agent applications, specialized cloud engine
 
 Browse. Explore. Engage.
 
-Edition ETH_10, updated 2026-12-17. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-17.
+Edition ETH_10, updated 2026-12-18. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-17.
+
+## State on 2026-12-18
+
+- Canon for ETH_10: 79 technical specifications, 79 provisional applications, 10 families.
+- Live: ethraeon.ai, ethraeon.systems, papers.ethraeon.ai, contact.ethraeon.ai and research.ethraeon.ai answer 200.
+- The estate deploys from `main` of the application repository with wrangler; this profile repository holds the organization profile and community files only.
+- The work in progress is handed to the next team as three written records: a directive, a handoff note and a machine readable carry file. They list every open item with its owner and the rules that carry. They are kept in the private round root of the ETHRAEON application work, not in this repository.
 
 ## Category-leading enterprise built for AGI and ASI class and post-quantum solutions
 
