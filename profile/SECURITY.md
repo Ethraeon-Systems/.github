@@ -23,9 +23,9 @@ Out of scope: third-party dependencies, hosted infrastructure providers (Cloudfl
 
 ## Certification posture
 
-ETHRAEON Systems is GitHub Enterprise verified with self-certified operational standards. SOC 2 Type II preparation is self-certified pending Q3 2026. Independent third-party audit is not claimed at this date. ISO 42001 readiness posture is maintained; certification is not claimed.
+ETHRAEON Systems is GitHub Enterprise verified with self-certified operational standards. SOC 2 Type II controls are self-certified. Independent third-party audit is not claimed at this date. ISO 42001 readiness posture is maintained; certification is not claimed.
 
-All security claims are verifiable against the ETHRAEON evidence chain rooted at 687e0c0f under CEO sovereign authority (S. Jason Prohaska).
+All security claims are verifiable against the ETHRAEON evidence chain under CEO sovereign authority (S. Jason Prohaska).
 
 ## Safe harbor
 
