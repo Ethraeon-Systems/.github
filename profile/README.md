@@ -13,7 +13,7 @@ Cross-sector and cross-border multi-agent applications, specialized cloud engine
 
 Browse. Explore. Engage.
 
-Edition ETH_10, updated 2026-12-17. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-17.
+Edition ETH_10, updated 2026-12-23. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-23.
 
 ## Category-leading enterprise built for AGI and ASI class and post-quantum solutions
 
@@ -139,36 +139,36 @@ Domains, demonstrations, SaaS, white-label, subscriptions, pricing and more.
 - [Haptic demonstration](https://verify.ethraeon.ai/sovereign-tech/)
 - [Challenge Board (ETH 001 and 007)](https://verify.ethraeon.ai/products/challenge-board.html)
 - [Decision Trace (ETH 001)](https://verify.ethraeon.ai/products/decision-trace.html)
-- [ClauseCraft Capsule](https://verify.ethraeon.ai/products/constitutional-capsule.html)
-- [Democratic AI reference implementation](https://verify.ethraeon.ai/products/democratic-ai.html)
+- [ClauseCraft Capsule](https://verify.ethraeon.ai/products/constitutional-capsule)
+- [Democratic AI reference implementation](https://verify.ethraeon.ai/products/democratic-ai)
 
 ## Empathy apps
 
 - [Color Vision Pro](https://verify.ethraeon.ai/products/color-vision-pro.html)
-- [Dyslexic for a Day](https://verify.ethraeon.ai/products/dyslexic-for-a-day.html)
+- [Dyslexic for a Day](https://verify.ethraeon.ai/products/dyslexic-for-a-day)
 - [FactPulse Pro](https://verify.ethraeon.ai/factpulse-pro/)
 
 ## Creative pipeline, infrastructure and SaaS
 
 - [Art workflow for galleries and museums](https://verify.ethraeon.ai/products/art-workflow/)
-- [AURIX personal frequency app](https://verify.ethraeon.ai/products/aurix.html)
-- [ETHRAEON Trinity](https://verify.ethraeon.ai/products/trinity-arcanum.html)
+- [AURIX personal frequency app](https://verify.ethraeon.ai/products/aurix)
+- [ETHRAEON Trinity](https://verify.ethraeon.ai/products/trinity-arcanum)
 - [TRACELET 1QA agent shell](https://verify.ethraeon.ai/products/tracelet)
 - [CORIX risk index](https://verify.ethraeon.ai/systems/corix/)
 - [Rylin's Faith](https://ethraeon.ai/games/rylins-faith/): a unique world building engine used to shape a user-centric journey driven game. Check it out.
 
 ## Products and decision engines
 
-- [KAIROS OS](https://verify.ethraeon.ai/products/kairos-os.html)
+- [KAIROS OS](https://verify.ethraeon.ai/products/kairos-os)
 - [GENESIS OS](https://verify.ethraeon.ai/products/genesis.html)
-- [GENTHOS OS](https://verify.ethraeon.ai/products/genthos.html)
+- [GENTHOS OS](https://verify.ethraeon.ai/products/genthos)
 - [LUMENA affective intelligence platform](https://verify.ethraeon.ai/products/lumena.html)
-- [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism.html)
-- [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin.html)
-- [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos.html)
+- [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism)
+- [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin)
+- [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos)
 - PRAXIS-CC for regulated environments
-- [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble.html)
-- [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite.html)
+- [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble)
+- [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite)
 - [ARIA, NIST framework federated solution](https://verify.ethraeon.ai/products/aria/)
 - [ARIA-AGI measurement engine](https://verify.ethraeon.ai/products/aria-agi/)
 - [`Intake Orchestrator`: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/)
