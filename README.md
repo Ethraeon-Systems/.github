@@ -53,7 +53,6 @@ Humanitas Ante Machinam (Humanity first)
 ## Services and infrastructure
 
 - Implementations for enterprise: Microsoft, AWS, SAP, ERP, Anthropic, OpenAI, model independent.
-- UNESCO cultural intelligence.
 - Compliance validation.
 - Architecture based customer experience.
 - Real-time cultural adaptation.
