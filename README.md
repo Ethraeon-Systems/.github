@@ -16,7 +16,7 @@ Browse. Explore. Engage.
 
 Edition ETH_10, updated 2026-12-24.
 
-## ETHRAEON is a category leading enterprise built for AGI / ASI class and post Quantum solutions
+## Sovereign Recursive Intelligence (SRI)
 
 Sovereign Recursive Intelligence (SRI), is a human-anchored continuity foundational architectural component that preserves intent, constraints, evidence, authorship, governance, and accountability across distributed machine systems while maintaining absolute human decisions and human authority.
 
@@ -84,15 +84,6 @@ curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
   "found": false
 }
 ```
-
-## Templates
-
-- Complete Source Code: Ready to deploy
-- Configuration Files: Environment setup
-- API Documentation: Integration endpoints
-- Testing Scripts: Validation and compliance
-- Deployment Guides: Step by Step available
-- Cultural Intelligence: Dignity preservation (People First)
 
 ## Services (partial)
 
@@ -173,13 +164,12 @@ Domains, Demonstrations, SAAS, Whitelabel, Subscriptions, Pricing + More.
 - [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism)
 - [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin)
 - [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos)
-- PRAXIS-CC for regulated environments
 - [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble)
 - [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite)
 - [ARIA, NIST framework federated solution](https://verify.ethraeon.ai/products/aria/)
 - [ARIA-AGI measurement engine](https://verify.ethraeon.ai/products/aria-agi/)
-- [`Intake Orchestrator`: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/)
-- [`Real-Estate Orchestrator` for leasing, tenancy and fair housing](https://verify.ethraeon.ai/products/real-estate-orchestrator/)
+- [Intake Orchestrator: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/)
+- [Real-Estate Orchestrator for leasing, tenancy and fair housing](https://verify.ethraeon.ai/products/real-estate-orchestrator/)
 - [VividForge Studio experience integrations](https://verify.ethraeon.ai/vividforge/)
 
 ## Systems
@@ -198,7 +188,7 @@ Domains, Demonstrations, SAAS, Whitelabel, Subscriptions, Pricing + More.
 - [Compliance engine](https://verify.ethraeon.ai/products/compliance-engine/)
 - [Governance dashboard and AI monitoring](https://verify.ethraeon.ai/products/governance-dashboard/)
 - [Decision audit system for regulated environments](https://verify.ethraeon.ai/products/decision-audit/)
-- [`Multi-Agent Orchestrator`](https://verify.ethraeon.ai/products/multi-agent-orchestrator/)
+- [Multi-Agent Orchestrator](https://verify.ethraeon.ai/products/multi-agent-orchestrator/)
 - [CRF](https://ethraeon.ai/crf/)
 - [Adhesion](https://ethraeon.ai/adhesion/)
 
