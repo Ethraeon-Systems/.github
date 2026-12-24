@@ -7,13 +7,13 @@ This organization is the public, non-IP collaboration portal for ETHRAEON System
 - [Organization profile repository](https://github.com/Ethraeon-Systems/.github)
 - [Inquiries](https://contact.ethraeon.ai/)
 
-ETHRAEON is a native AI platform offering enterprise software, agentic solutions and distributed compute for intelligent systems at scale. Its shared architecture amplifies human ingenuity and creativity.
+ETHRAEON is a native AI platform offering enterprise software, agentic solutions and distributed compute for intelligent systems. Its shared constitutional architecture amplifies human ingenuity and creativity.
 
 Cross-sector and cross-border multi-agent applications, specialized cloud engineering and foundational governance for autonomous development, research and creative pipelines. Licensed, white-label and dedicated-deployment solutions for any enterprise.
 
 Browse. Explore. Engage.
 
-Edition ETH_10, updated 2026-12-23. 79 technical specifications, 79 provisional applications, 10 families. Every ETHRAEON link in this file answered HTTP 200 on 2026-12-23.
+Edition ETH_10, updated 2026-12-23. 79 technical specifications, 79 provisional applications, 10 families.
 
 ## Category-leading enterprise built for AGI and ASI class and post-quantum solutions
 
@@ -71,10 +71,23 @@ Humanitas Ante Machinam (Humanity first)
 [Architecture: the six-tier architecture](https://ethraeon.ai/architecture/)
 - Cloud enabled.
 - Cloudflare edge with Zero Trust.
-- Reverse proxied through Caddy.
-- IPFS trace.
 - GitHub CI/CD and CDN automation.
-- Self-hosted infrastructure at 1984.is (Iceland), Debian and Kubernetes.
+- Cloudflare serves the site and the services, with Zero Trust on private areas.
+
+## Working example
+
+To look up whether a file's SHA-256 fingerprint is on record:
+
+```sh
+curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
+```
+
+```json
+{
+  "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+  "found": false
+}
+```
 
 ## Templates
 
@@ -114,17 +127,17 @@ Domains, demonstrations, SaaS, white-label, subscriptions, pricing and more.
 ## The twelve domains
 
 - [ingombrante](https://ingombrante.com/): the founder
-- [ETHRAEON](https://ethraeon.ai): home
+- [ETHRAEON](https://ethraeon.ai): home. ETHRAEON makes software for teams that put AI to work and need to know what it decided.
 - [ETHRAEON Systems](https://ethraeon.systems/): developer hub
 - [ETHRAEON](https://ethraeon.com/): company domain
-- [ARCANUM](https://arcanumtech.io/): deep reasoning intelligence
-- [GENESIS](https://genesisfoundation.systems/): the Genesis engine
-- [GENTHOS](https://genthos.systems/): the Genthos engine
-- [HF/OS](https://hfos.systems/): human factors operating system
-- [KAIROS](https://kairossystem.com/): temporal governance
-- [ORBITAL Framework](https://orbitalframework.org/): multi-tenancy
-- [SOVRIN](https://sovrin.systems/): dual governance layer
-- [VELCORIA](https://velcoria.org/): foundation and research platform
+- [ARCANUM](https://arcanumtech.io/): deep reasoning intelligence. Puts the results of several tools into one answer you can check.
+- [GENESIS](https://genesisfoundation.systems/): the Genesis engine. See which steps of your work can start now.
+- [GENTHOS](https://genthos.systems/): the Genthos engine. Have your business writing refined before it goes out.
+- [HF/OS](https://hfos.systems/): human factors operating system. Screens your people can act on without guessing.
+- [KAIROS](https://kairossystem.com/): temporal governance. Tells you what can go ahead now, what has to wait and who to ask.
+- [ORBITAL Framework](https://orbitalframework.org/): multi-tenancy. Find the system that is still running last month's rules.
+- [SOVRIN](https://sovrin.systems/): dual governance layer. Ten questions that tell you whether to go ahead, wait, stop or ask someone.
+- [VELCORIA](https://velcoria.org/): foundation and research platform. Harmony through technology, humanity through wisdom, for the good of all concerned, for this and future generations.
 
 ## Verify portals
 
@@ -132,68 +145,68 @@ Domains, demonstrations, SaaS, white-label, subscriptions, pricing and more.
 - [Compliance registry](https://ethraeon.ai/compliance/)
 - [Verify demonstration](https://verify.ethraeon.ai/)
 - [CIGS standards](https://verify.ethraeon.ai/cigs/)
-- [SCL, Sovereign Control Layer](https://verify.ethraeon.ai/scl/)
+- [SCL, Sovereign Control Layer](https://verify.ethraeon.ai/scl/): For eight kinds of high-stakes decision, sets out who may decide and when to stop.
 
 ## Demonstrations
 
 - [Haptic demonstration](https://verify.ethraeon.ai/sovereign-tech/)
-- [Challenge Board (ETH 001 and 007)](https://verify.ethraeon.ai/products/challenge-board.html)
-- [Decision Trace (ETH 001)](https://verify.ethraeon.ai/products/decision-trace.html)
-- [ClauseCraft Capsule](https://verify.ethraeon.ai/products/constitutional-capsule)
-- [Democratic AI reference implementation](https://verify.ethraeon.ai/products/democratic-ai)
+- [Challenge Board (ETH 001 and 007)](https://verify.ethraeon.ai/products/challenge-board.html): Describe a hard decision and see it questioned from several sides.
+- [Decision Trace (ETH 001)](https://verify.ethraeon.ai/products/decision-trace.html): Follow one AI decision from the request to the person who approved it.
+- [ClauseCraft Capsule](https://verify.ethraeon.ai/products/constitutional-capsule): Put what you want to do, its limits and the review it needs on one page.
+- [Democratic AI reference implementation](https://verify.ethraeon.ai/products/democratic-ai): An example of a town setting its priorities, with AI helping and people deciding.
 
 ## Empathy apps
 
-- [Color Vision Pro](https://verify.ethraeon.ai/products/color-vision-pro.html)
-- [Dyslexic for a Day](https://verify.ethraeon.ai/products/dyslexic-for-a-day)
-- [FactPulse Pro](https://verify.ethraeon.ai/factpulse-pro/)
+- [Color Vision Pro](https://verify.ethraeon.ai/products/color-vision-pro.html): Choose a kind of color blindness and see how a screen looks to that person.
+- [Dyslexic for a Day](https://verify.ethraeon.ai/products/dyslexic-for-a-day): Read a business letter as a reader with dyslexia might see it.
+- [FactPulse Pro](https://verify.ethraeon.ai/factpulse-pro/): Find out whether a web page backs up a claim, and read the sentence that does.
 
 ## Creative pipeline, infrastructure and SaaS
 
-- [Art workflow for galleries and museums](https://verify.ethraeon.ai/products/art-workflow/)
-- [AURIX personal frequency app](https://verify.ethraeon.ai/products/aurix)
+- [Art workflow for galleries and museums](https://verify.ethraeon.ai/products/art-workflow/): Turn your collection list into website entries your curators approve.
+- [AURIX personal frequency app](https://verify.ethraeon.ai/products/aurix): Know how much you have left before you say yes.
 - [ETHRAEON Trinity](https://verify.ethraeon.ai/products/trinity-arcanum)
-- [TRACELET 1QA agent shell](https://verify.ethraeon.ai/products/tracelet)
-- [CORIX risk index](https://verify.ethraeon.ai/systems/corix/)
-- [Rylin's Faith](https://ethraeon.ai/games/rylins-faith/): a unique world building engine used to shape a user-centric journey driven game. Check it out.
+- [TRACELET 1QA agent shell](https://verify.ethraeon.ai/products/tracelet): Checks what a program or an AI wants to do before your systems do it.
+- [CORIX risk index](https://verify.ethraeon.ai/systems/corix/): See how risky your AI setup is, in four questions.
+- [Rylin's Faith](https://ethraeon.ai/games/rylins-faith/): a unique world building engine used to shape a user-centric journey driven game. Check it out. Play as Rylin in a city where memory shapes identity.
 
 ## Products and decision engines
 
-- [KAIROS OS](https://verify.ethraeon.ai/products/kairos-os)
-- [GENESIS OS](https://verify.ethraeon.ai/products/genesis.html)
-- [GENTHOS OS](https://verify.ethraeon.ai/products/genthos)
-- [LUMENA affective intelligence platform](https://verify.ethraeon.ai/products/lumena.html)
-- [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism)
-- [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin)
-- [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos)
+- [KAIROS OS](https://verify.ethraeon.ai/products/kairos-os): Tells you what can go ahead now, what has to wait and who to ask.
+- [GENESIS OS](https://verify.ethraeon.ai/products/genesis.html): See which steps of your work can start now.
+- [GENTHOS OS](https://verify.ethraeon.ai/products/genthos): Have your business writing refined before it goes out.
+- [LUMENA affective intelligence platform](https://verify.ethraeon.ai/products/lumena.html): Nine companions, each with its own name and purpose.
+- [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism): Hear the doubts before your customers have them.
+- [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin): Ten questions that tell you whether to go ahead, wait, stop or ask someone.
+- [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos): Check a statement before you repeat it.
 - PRAXIS-CC for regulated environments
-- [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble)
-- [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite)
-- [ARIA, NIST framework federated solution](https://verify.ethraeon.ai/products/aria/)
-- [ARIA-AGI measurement engine](https://verify.ethraeon.ai/products/aria-agi/)
-- [`Intake Orchestrator`: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/)
-- [`Real-Estate Orchestrator` for leasing, tenancy and fair housing](https://verify.ethraeon.ai/products/real-estate-orchestrator/)
-- [VividForge Studio experience integrations](https://verify.ethraeon.ai/vividforge/)
+- [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble): Says whether a request may go ahead, is refused or needs a person.
+- [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite): The ETHRAEON services your company needs, set up with you.
+- [ARIA, NIST framework federated solution](https://verify.ethraeon.ai/products/aria/): Know which AI decisions need a second look.
+- [ARIA-AGI measurement engine](https://verify.ethraeon.ai/products/aria-agi/): Score an AI from 0 to 100 on how widely it works, how freely it acts and how well it can be stopped.
+- [`Intake Orchestrator`: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/): Answer a few questions about an AI project and see how much checking it needs before you start.
+- [`Real-Estate Orchestrator` for leasing, tenancy and fair housing](https://verify.ethraeon.ai/products/real-estate-orchestrator/): Stop a home valuation or tenant choice that may be unfair until someone has written down why.
+- [VividForge Studio experience integrations](https://verify.ethraeon.ai/vividforge/): Tools for studios that build the worlds of their games and films.
 
 ## Systems
 
 - [Systems home](https://verify.ethraeon.ai/systems/)
-- [LYRA](https://verify.ethraeon.ai/lyra/)
-- [FOREST relation layer](https://verify.ethraeon.ai/forest/)
+- [LYRA](https://verify.ethraeon.ai/lyra/): Write one text for two readers and see which names and numbers each version kept.
+- [FOREST relation layer](https://verify.ethraeon.ai/forest/): Shows how the ETHRAEON systems relate to each other and which came from which.
 - [NEXUS constellation](https://ethraeon.ai/constellation/)
-- [ATLAS-C](https://ethraeon.ai/systems/atlas-c/)
+- [ATLAS-C](https://ethraeon.ai/systems/atlas-c/): Nine free tools for a project, from checking a name to a one-page brief.
 
-## White-label, licensable and acquisition sandboxes
+## White-label and licensable sandboxes
 
-- [FactPulse Pro sandbox](https://verify.ethraeon.ai/factpulse-pro/)
-- [Cross-border fraud detection](https://verify.ethraeon.ai/products/cross-border-fraud/)
-- [Image licence and attribution engine](https://verify.ethraeon.ai/products/attribution-engine/)
-- [Compliance engine](https://verify.ethraeon.ai/products/compliance-engine/)
-- [Governance dashboard and AI monitoring](https://verify.ethraeon.ai/products/governance-dashboard/)
-- [Decision audit system for regulated environments](https://verify.ethraeon.ai/products/decision-audit/)
-- [`Multi-Agent Orchestrator`](https://verify.ethraeon.ai/products/multi-agent-orchestrator/)
-- [CRF](https://ethraeon.ai/crf/)
-- [Adhesion](https://ethraeon.ai/adhesion/)
+- [FactPulse Pro sandbox](https://verify.ethraeon.ai/factpulse-pro/): Find out whether a web page backs up a claim, and read the sentence that does.
+- [Cross-border fraud detection](https://verify.ethraeon.ai/products/cross-border-fraud/): Send unusual payments to a person on your team, with the reason for each one.
+- [Image licence and attribution engine](https://verify.ethraeon.ai/products/attribution-engine/): Before you use a picture or a text, find out whether your license allows it.
+- [Compliance engine](https://verify.ethraeon.ai/products/compliance-engine/): See which rules you still have no proof for.
+- [Governance dashboard and AI monitoring](https://verify.ethraeon.ai/products/governance-dashboard/): See in one place whether the AI services you use are running, and since when they were not.
+- [Decision audit system for regulated environments](https://verify.ethraeon.ai/products/decision-audit/): Know who decided, what they looked at and when.
+- [`Multi-Agent Orchestrator`](https://verify.ethraeon.ai/products/multi-agent-orchestrator/): Run one job across several AI agents and say yes or no to the risky steps yourself.
+- [CRF](https://ethraeon.ai/crf/): Host a visiting residency with the rules agreed before anyone arrives.
+- [Adhesion](https://ethraeon.ai/adhesion/): Twelve questions show how hard it would be to change the AI you use.
 
 ## Films
 
