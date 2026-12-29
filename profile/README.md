@@ -14,7 +14,7 @@ Cross-sector and cross-border multi-agent applications, specialized cloud engine
 
 Browse. Explore. Engage.
 
-Edition ETH_10, updated 2026-12-24.
+Edition ETH_10, updated 2026-12-29.
 
 ## Sovereign Recursive Intelligence (SRI)
 
@@ -102,6 +102,7 @@ curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
 - [Ethraeon-Systems/ethraeon-core-services](https://github.com/Ethraeon-Systems/ethraeon-core-services): a public service layer.
 - `Ethraeon-Systems/ethraeon-canonical-app`
 - `Ethraeon-Systems/ethraeon-master-repo-ecosystems`
+- [Reflective Dialogue Kernel, live edition](https://analysis.ethraeon.ai/rdk/)
 - [Enterprise Open Source portal](https://github.com/enterprises/ethraeon-systems)
 
 ## Explore
@@ -123,71 +124,70 @@ Domains, Demonstrations, SAAS, Whitelabel, Subscriptions, Pricing + More.
 - [Sovrin Dual Governance Layer](https://sovrin.systems/)
 - [Velcoria Foundation + Research platform](https://velcoria.org/)
 
-## Verify portals
+## Registries and standards
 
-- [Apps and builds registry](https://verify.ethraeon.ai/apps/)
+- [Apps and builds registry](https://ethraeon.ai/apps/)
 - [Compliance registry](https://ethraeon.ai/compliance/)
-- [Verify demonstration](https://verify.ethraeon.ai/)
-- [CIGS standards](https://verify.ethraeon.ai/cigs/)
-- [SCL, Sovereign Control Layer](https://verify.ethraeon.ai/scl/)
+- [CIGS standards](https://ethraeon.ai/cigs/)
+- [SCL, Sovereign Control Layer](https://ethraeon.ai/scl/)
 
 ## Demonstrations
 
-- [Haptic demonstration](https://verify.ethraeon.ai/sovereign-tech/)
-- [Challenge Board (ETH 001 and 007)](https://verify.ethraeon.ai/products/challenge-board.html)
-- [Decision Trace (ETH 001)](https://verify.ethraeon.ai/products/decision-trace.html)
-- [ClauseCraft Capsule](https://verify.ethraeon.ai/products/constitutional-capsule)
-- [Democratic AI reference implementation](https://verify.ethraeon.ai/products/democratic-ai)
+- [Haptic demonstration](https://ethraeon.ai/sovereign-tech/)
+- [Challenge Board (ETH 001 and 007)](https://ethraeon.ai/products/challenge-board)
+- [Decision Trace (ETH 001)](https://ethraeon.ai/demos/decision-trace/)
+- [ClauseCraft Capsule](https://ethraeon.ai/products/constitutional-capsule)
+- [Democratic AI reference implementation](https://ethraeon.ai/products/democratic-ai)
 
 ## Empathy apps
 
-- [Color Vision Pro](https://verify.ethraeon.ai/products/color-vision-pro.html)
-- [Dyslexic for a Day](https://verify.ethraeon.ai/products/dyslexic-for-a-day)
-- [FactPulse Pro](https://verify.ethraeon.ai/factpulse-pro/)
+- [Color Vision Pro](https://ethraeon.ai/products/color-vision-pro)
+- [Dyslexic for a Day](https://ethraeon.ai/products/dyslexic-for-a-day)
+- [FactPulse Pro](https://ethraeon.ai/factpulse-pro/)
 
 ## Creative pipeline, infrastructure and SaaS
 
-- [Art workflow for galleries and museums](https://verify.ethraeon.ai/products/art-workflow/)
-- [AURIX personal frequency app](https://verify.ethraeon.ai/products/aurix)
-- [ETHRAEON Trinity](https://verify.ethraeon.ai/products/trinity-arcanum)
-- [TRACELET 1QA agent shell](https://verify.ethraeon.ai/products/tracelet)
-- [CORIX risk index](https://verify.ethraeon.ai/systems/corix/)
+- [Art workflow for galleries and museums](https://ethraeon.ai/products/art-workflow/)
+- [AURIX personal frequency app](https://ethraeon.ai/systems/aurix/)
+- [ETHRAEON Trinity](https://ethraeon.ai/products/trinity-arcanum)
+- [TRACELET 1QA agent shell](https://ethraeon.ai/systems/tracelet/)
+- [CORIX risk index](https://ethraeon.ai/systems/corix/)
 - [Rylin's Faith](https://ethraeon.ai/games/rylins-faith/): Rylin's Faith is a unique world building engine used to shape a user-centric journey driven game. Check it out.
 
 ## Products and decision engines
 
-- [KAIROS OS](https://verify.ethraeon.ai/products/kairos-os)
-- [GENESIS OS](https://verify.ethraeon.ai/products/genesis.html)
-- [GENTHOS OS](https://verify.ethraeon.ai/products/genthos)
-- [LUMENA affective intelligence platform](https://verify.ethraeon.ai/products/lumena.html)
-- [PRISM synthetic personas and market research engine](https://verify.ethraeon.ai/products/prism)
-- [SOVRIN intelligence platform](https://verify.ethraeon.ai/products/sovrin)
-- [MYTHOS ethical reflection layer](https://verify.ethraeon.ai/products/mythos)
-- [ETHRAEON BUBBLE multi-tenant container](https://verify.ethraeon.ai/products/bubble)
-- [Enterprise Suite federated multi-tenant solution](https://verify.ethraeon.ai/products/enterprise-suite)
-- [ARIA, NIST framework federated solution](https://verify.ethraeon.ai/products/aria/)
-- [ARIA-AGI measurement engine](https://verify.ethraeon.ai/products/aria-agi/)
-- [Intake Orchestrator: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://verify.ethraeon.ai/products/intake-orchestrator/)
-- [Real-Estate Orchestrator for leasing, tenancy and fair housing](https://verify.ethraeon.ai/products/real-estate-orchestrator/)
-- [VividForge Studio experience integrations](https://verify.ethraeon.ai/vividforge/)
+- [KAIROS OS](https://ethraeon.ai/systems/kairos/)
+- [GENESIS OS](https://ethraeon.ai/systems/genesis/)
+- [GENTHOS OS](https://genthos.systems/)
+- [LUMENA affective intelligence platform](https://ethraeon.ai/lumena/)
+- [PRISM synthetic personas and market research engine](https://ethraeon.ai/systems/prism/)
+- [SOVRIN intelligence platform](https://ethraeon.ai/systems/sovrin/)
+- [MYTHOS ethical reflection layer](https://ethraeon.ai/systems/mythos/)
+- [ETHRAEON BUBBLE multi-tenant container](https://ethraeon.ai/systems/ethraeon-bubble/)
+- [Enterprise Suite federated multi-tenant solution](https://ethraeon.ai/products/enterprise-suite)
+- [ARIA, NIST framework federated solution](https://ethraeon.ai/products/aria/)
+- [ARIA-AGI measurement engine](https://ethraeon.ai/products/aria-agi/)
+- [Intake Orchestrator: EU AI Act, NIS2, DORA, GDPR, ISO 42001, NIST AI RMF](https://ethraeon.ai/products/intake-orchestrator/)
+- [Real-Estate Orchestrator for leasing, tenancy and fair housing](https://ethraeon.ai/products/real-estate-orchestrator/)
+- [VividForge Studio experience integrations](https://ethraeon.ai/vividforge/)
 
 ## Systems
 
-- [Systems home](https://verify.ethraeon.ai/systems/)
-- [LYRA](https://verify.ethraeon.ai/lyra/)
-- [FOREST relation layer](https://verify.ethraeon.ai/forest/)
+- [Systems home](https://ethraeon.ai/systems/)
+- [LYRA](https://ethraeon.ai/lyra/)
+- [FOREST relation layer](https://ethraeon.ai/forest/)
 - [NEXUS constellation](https://ethraeon.ai/constellation/)
 - [ATLAS-C](https://ethraeon.ai/systems/atlas-c/)
 
 ## White-label and licensable sandboxes
 
-- [FactPulse Pro sandbox](https://verify.ethraeon.ai/factpulse-pro/)
-- [Cross-border fraud detection](https://verify.ethraeon.ai/products/cross-border-fraud/)
-- [Image licence and attribution engine](https://verify.ethraeon.ai/products/attribution-engine/)
-- [Compliance engine](https://verify.ethraeon.ai/products/compliance-engine/)
-- [Governance dashboard and AI monitoring](https://verify.ethraeon.ai/products/governance-dashboard/)
-- [Decision audit system for regulated environments](https://verify.ethraeon.ai/products/decision-audit/)
-- [Multi-Agent Orchestrator](https://verify.ethraeon.ai/products/multi-agent-orchestrator/)
+- [FactPulse Pro sandbox](https://ethraeon.ai/factpulse-pro/)
+- [Cross-border fraud detection](https://ethraeon.ai/products/cross-border-fraud/)
+- [Image license and attribution engine](https://ethraeon.ai/products/attribution-engine/)
+- [Compliance engine](https://ethraeon.ai/products/compliance-engine/)
+- [Governance dashboard and AI monitoring](https://ethraeon.ai/products/governance-dashboard/)
+- [Decision audit system for regulated environments](https://ethraeon.ai/products/decision-audit/)
+- [Multi-Agent Orchestrator](https://ethraeon.ai/products/multi-agent-orchestrator/)
 - [CRF](https://ethraeon.ai/crf/)
 - [Adhesion](https://ethraeon.ai/adhesion/)
 
@@ -195,7 +195,7 @@ Domains, Demonstrations, SAAS, Whitelabel, Subscriptions, Pricing + More.
 
 - [Films](https://ethraeon.ai/films/)
 - [Manifesto](https://ethraeon.ai/films/manifesto/)
-- [The Nexus of All Possible Mornings](https://ethraeon.ai/films/nexus-of-all-mornings/)
+- [The Nexus of All Possible Mornings](https://ethraeon.ai/films/nexus-of-all-possible-mornings/)
 
 ## Downloads and engineering guide
 
@@ -206,14 +206,11 @@ Domains, Demonstrations, SAAS, Whitelabel, Subscriptions, Pricing + More.
 
 79 provisional applications / 79 technical specifications / 10 families
 
-Portfolio review is available strict MNDA.
-
 ## Engineering
 
 - Evidence graphs required for all state changes
 - Direct provider and vendor control for enterprise and sovereign deployments
 - Third-party procurement for non-white label is customer selected
-- Mapped: SOC 2 · ISO/IEC 42001 · EU AI Act · NIST AI RMF · WAI-ARIA · ARIA
 
 ## More
 
@@ -226,8 +223,8 @@ Portfolio review is available strict MNDA.
 ## For investors and partners
 
 - [Request a briefing](https://ethraeon.ai/request-briefing/)
-- [Analyst overview](https://ethraeon.ai/analyst/)
-- [Investor summary](https://verify.ethraeon.ai/investor/)
+- [Analyst kit](https://ethraeon.ai/diligence/analyst-kit/)
+- [Investor information](https://ethraeon.ai/investors/)
 
 ## Trust Center, terms and SLA
 
@@ -235,7 +232,8 @@ Portfolio review is available strict MNDA.
 - [Terms of Service](https://ethraeon.ai/terms/)
 - [Service Level Agreement](https://ethraeon.ai/sla/)
 - [Privacy Policy](https://ethraeon.ai/privacy/)
-- [Security Policy](https://ethraeon.ai/security/)
+- [Security Policy](https://ethraeon.ai/security/) and [SECURITY.md](https://github.com/Ethraeon-Systems/.github/blob/main/SECURITY.md)
+- [License](https://github.com/Ethraeon-Systems/.github/blob/main/LICENSE)
 - [Cookie Policy](https://ethraeon.ai/cookies/)
 - [SOC 2 readiness summary](https://ethraeon.ai/trust/soc2/)
 - [ISO 42001 readiness summary](https://ethraeon.ai/trust/iso-42001/)
