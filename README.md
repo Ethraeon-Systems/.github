@@ -14,7 +14,7 @@ Cross-sector and cross-border multi-agent applications, specialized cloud engine
 
 Browse. Explore. Engage.
 
-Edition ETH_10, updated 2026-12-29.
+Edition ETH_10, updated 2026-12-30.
 
 ## Sovereign Recursive Intelligence (SRI)
 
@@ -98,7 +98,7 @@ curl https://api.ethraeon.ai/edg/$(printf 'hello' | shasum -a 256 | cut -c1-64)
 
 ## Repositories
 
-- [Ethraeon-Systems/.github](https://github.com/Ethraeon-Systems/.github)
+- [Ethraeon-Systems/.github](https://github.com/Ethraeon-Systems/.github): the organization profile with its license, security policy, contribution guide and code of conduct.
 - [Ethraeon-Systems/ethraeon-core-services](https://github.com/Ethraeon-Systems/ethraeon-core-services): a public service layer.
 - `Ethraeon-Systems/ethraeon-canonical-app`
 - `Ethraeon-Systems/ethraeon-master-repo-ecosystems`
